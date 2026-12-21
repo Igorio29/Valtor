@@ -189,6 +189,19 @@ const chapters = [
     format: "HQ",
     tone: "Valtor",
   },
+  {
+    id: "capitulo-16",
+    number: "Capítulo XVI",
+    title: "A partida",
+    world: "Valtor",
+    description:
+      "O exército parte de Valtor. Igor assume o comando como Capitão Corvo, recebe a bênção do rei e, na estrada, lembra uma conversa com Godric.",
+    folder: "Capitulos/Capitulo-16",
+    pages: 18,
+    extension: "jpg",
+    format: "HQ",
+    tone: "Valtor",
+  },
   /*
   Para adicionar um novo capítulo, copie este modelo e ajuste os campos:
   {
