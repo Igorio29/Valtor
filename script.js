@@ -202,6 +202,19 @@ const chapters = [
     format: "HQ",
     tone: "Valtor",
   },
+  {
+    id: "capitulo-17",
+    number: "Capítulo XVII",
+    title: "A Emboscada",
+    world: "Valtor",
+    description:
+      "Na encruzilhada leste, o grupo de Valtor arma o cerco contra o comboio de Ellaris. Quando os Carmesins se revelam entre os soldados, Igor enfrenta três de uma vez.",
+    folder: "Capitulos/Capitulo-17",
+    pages: 30,
+    extension: "jpg",
+    format: "HQ",
+    tone: "Valtor",
+  },
   /*
   Para adicionar um novo capítulo, copie este modelo e ajuste os campos:
   {
