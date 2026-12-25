@@ -215,6 +215,19 @@ const chapters = [
     format: "HQ",
     tone: "Valtor",
   },
+  {
+    id: "capitulo-18",
+    number: "Capítulo XVIII",
+    title: "Capítulo XVIII",
+    world: "Valtor",
+    description:
+      "Na noite depois da batalha, Igor se afasta do acampamento. Matheo, South e Júlia vão até ele antes de o exército seguir viagem.",
+    folder: "Capitulos/Capitulo-18",
+    pages: 24,
+    extension: "jpg",
+    format: "HQ",
+    tone: "Valtor",
+  },
   /*
   Para adicionar um novo capítulo, copie este modelo e ajuste os campos:
   {
