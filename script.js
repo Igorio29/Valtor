@@ -228,6 +228,19 @@ const chapters = [
     format: "HQ",
     tone: "Valtor",
   },
+  {
+    id: "capitulo-19",
+    number: "Capítulo XIX",
+    title: "A Segunda Batalha",
+    world: "Valtor",
+    description:
+      "A Ordem marcha contra a guarnição de Ellaris numa antiga passagem de pedra. No meio da luta, um prisioneiro fala o nome de Godric.",
+    folder: "Capitulos/Capitulo-19",
+    pages: 40,
+    extension: "jpg",
+    format: "HQ",
+    tone: "Valtor",
+  },
   /*
   Para adicionar um novo capítulo, copie este modelo e ajuste os campos:
   {
