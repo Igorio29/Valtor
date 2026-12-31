@@ -241,6 +241,19 @@ const chapters = [
     format: "HQ",
     tone: "Valtor",
   },
+  {
+    id: "capitulo-20",
+    number: "Capítulo XX",
+    title: "A Retomada",
+    world: "Valtor",
+    description:
+      "Ellaris ataca o acampamento durante a noite. Depois da batalha, uma insígnia leva Júlia a lembrar da hierarquia dos Carmesins.",
+    folder: "Capitulos/Capitulo-20",
+    pages: 55,
+    extension: "jpg",
+    format: "HQ",
+    tone: "Valtor",
+  },
   /*
   Para adicionar um novo capítulo, copie este modelo e ajuste os campos:
   {
